@@ -9,9 +9,8 @@ The repository is organized by week. Each weekly folder may include example appl
 ```text
 psgv-sweng889/
 ├── week1/
-├── week2/
 ├── week3/
 ├── week4/
 ├── week5/
 ├── week6/
-└── week7/
+
