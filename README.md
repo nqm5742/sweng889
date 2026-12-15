@@ -1,6 +1,6 @@
 # SWENG 889: AI-Assisted Software Engineering
 
-This repository contains course materials, examples, tutorials, and starter code for **SWENG 889: AI-Assisted Software Engineering** at Penn State Great Valley.
+This repository contains course materials, examples, tutorials, and starter code for **SWENG 889: AI-Assisted Software Engineering** at Penn State University.
 
 The repository is organized by week. Each weekly folder may include example applications, hands-on exercises, tutorials, and starter files for individual assignments.
 
