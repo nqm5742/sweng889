@@ -7,7 +7,7 @@ The repository is organized by week. Each weekly folder may include example appl
 ## Repository Structure
 
 ```text
-psgv-sweng889/
+sweng889/
 ├── week1/
 ├── week3/
 ├── week4/
